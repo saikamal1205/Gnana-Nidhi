@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Gnana Nidhi",
+    "slug": "gnana-nidhi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF6EC",
+    "splash": {
+      "backgroundColor": "#5A1F1F"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gnananidhi.app"
+    },
+    "android": {
+      "package": "com.gnananidhi.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#5A1F1F"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
